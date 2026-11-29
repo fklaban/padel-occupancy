@@ -1007,11 +1007,13 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-29,forpadel,For Padel Zdiměřice,4,112,2,0.0179
 2026-11-29,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
 2026-11-29,modrany,LTC Modřany 2005,3,87,0,0.0000
-2026-11-29,neride,TK Neridé,3,108,75,0.6944
-2026-11-29,onepadel,One Padel Zličín,9,306,226,0.7386
-2026-11-29,plechovka,PLECHOVKA Dubeč,3,72,62,0.8611
-2026-11-29,powers,Padel Powers Smíchov,8,288,231,0.8021
+2026-11-29,neride,TK Neridé,3,108,78,0.7222
+2026-11-29,onepadel,One Padel Zličín,9,306,215,0.7026
+2026-11-29,plechovka,PLECHOVKA Dubeč,3,72,64,0.8889
+2026-11-29,powers,Padel Powers Smíchov,8,288,233,0.8090
 2026-11-29,radotin,Padel Radotín,3,90,0,0.0000
 2026-11-29,satalice,Padel Satalice,2,56,0,0.0000
-2026-11-29,thecourt,The Court,2,68,12,0.1765
+2026-11-29,sparta,TK Sparta Praha,2,48,0,0.0000
+2026-11-29,thecourt,The Court,2,68,16,0.2353
 2026-11-29,vestec,Tenis Centrum HEAD Vestec,5,155,121,0.7806
+2026-11-29,wilson,Wilson Tenis Centrum,2,60,0,0.0000
