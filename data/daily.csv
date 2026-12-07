@@ -1116,15 +1116,16 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-06,thecourt,The Court,2,68,35,0.5147
 2026-12-06,vestec,Tenis Centrum HEAD Vestec,5,160,119,0.7438
 2026-12-07,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-07,cpa,CPA Arena (Czech Padel Academy),2,62,22,0.3548
+2026-12-07,cpa,CPA Arena (Czech Padel Academy),2,62,18,0.2903
 2026-12-07,dzus,Padel Džus,4,128,58,0.4531
 2026-12-07,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-07,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
 2026-12-07,modrany,LTC Modřany 2005,3,93,0,0.0000
-2026-12-07,neride,TK Neridé,3,108,41,0.3796
-2026-12-07,onepadel,One Padel Zličín,9,306,109,0.3562
+2026-12-07,neride,TK Neridé,3,108,43,0.3981
+2026-12-07,onepadel,One Padel Zličín,9,306,123,0.4020
 2026-12-07,plechovka,PLECHOVKA Dubeč,3,81,33,0.4074
-2026-12-07,powers,Padel Powers Smíchov,8,288,213,0.7396
+2026-12-07,powers,Padel Powers Smíchov,8,288,219,0.7604
 2026-12-07,radotin,Padel Radotín,3,90,0,0.0000
-2026-12-07,thecourt,The Court,2,68,12,0.1765
-2026-12-07,vestec,Tenis Centrum HEAD Vestec,5,170,85,0.5000
+2026-12-07,thecourt,The Court,2,68,14,0.2059
+2026-12-07,vestec,Tenis Centrum HEAD Vestec,5,170,91,0.5353
+2026-12-07,wilson,Wilson Tenis Centrum,2,60,0,0.0000
