@@ -11,7 +11,8 @@ from datetime import date
 
 from bs4 import BeautifulSoup
 
-from ..core import BOOKED, FREE, CourtDay, Day, Venue, now_local, session
+from ..core import BOOKED, FREE, CourtDay, Day, Venue, minutes, now_local
+from .chromium import render
 
 URL = "https://rezervace.padelslavia.cz/"
 
@@ -19,7 +20,7 @@ URL = "https://rezervace.padelslavia.cz/"
 def fetch(venue: Venue, day: date) -> Day:
     if day != now_local().date():
         return {}
-    soup = BeautifulSoup(session().get(URL, timeout=30).text, "html.parser")
+    soup = BeautifulSoup(render(URL), "html.parser")
     table = soup.select_one("section.tabulka-rezervace table") or soup.find("table")
     if table is None:
         raise RuntimeError("Slavia reservation table not found")
@@ -52,4 +53,12 @@ def fetch(venue: Venue, day: date) -> Day:
     pattern = venue.params.get("exclude")
     if pattern:
         courts = {k: v for k, v in courts.items() if pattern.lower() not in v.name.lower()}
+    # In winter the published grid marks closed hours as "obsazeno".  Keep
+    # only the club's advertised bookable window so closures never inflate
+    # occupancy.  The window remains a venue parameter because it changes
+    # with Slavia's seasonal schedule.
+    if hours := venue.params.get("hours"):
+        start, end = (minutes(t) for t in hours)
+        for court in courts.values():
+            court.cells = {t: status for t, status in court.cells.items() if start <= minutes(t) < end}
     return courts

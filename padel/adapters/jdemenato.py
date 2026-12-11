@@ -5,6 +5,9 @@ court and a row per half hour. Cells carry classes like `timetableFree`,
 `timetableOccupied` and `time480` (minutes since midnight) and use rowspan
 for longer blocks. Past cells keep their status. Only today is reachable
 without following session-bound links, which is all we need.
+
+A club without its own overview page can still be listed in the jdemenato
+portal; set `page` to that calendar's path under /reservation/.
 """
 
 from __future__ import annotations
@@ -16,7 +19,7 @@ from bs4 import BeautifulSoup
 
 from ..core import BOOKED, FREE, CourtDay, Day, Venue, describe, hhmm, now_local, session
 
-URL = "https://jdemenato.cz/reservation/{slug}/reservationcalendaroverview"
+URL = "https://jdemenato.cz/reservation/{page}"
 TIME = re.compile(r"^time(\d+)$")
 
 
@@ -31,7 +34,8 @@ def _status(classes: list[str]) -> str | None:
 def fetch(venue: Venue, day: date) -> Day:
     if day != now_local().date():
         return {}
-    r = session().get(URL.format(slug=venue.params["slug"]), timeout=30)
+    page = venue.params.get("page") or f"{venue.params['slug']}/reservationcalendaroverview"
+    r = session().get(URL.format(page=page), timeout=30)
     table = BeautifulSoup(r.text, "html.parser").find("table", class_="verticalTimetable")
     if table is None:
         raise RuntimeError(f"jdemenato timetable not found: {describe(r)}")

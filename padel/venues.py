@@ -33,34 +33,51 @@ VENUES = [
     # --- Reenio ----------------------------------------------------------
     Venue("cisarska", "Areál Císařská louka", "reenio",
           {"slug": "areal-cisarska-louka", "service": "padel", "hours": ("09:00", "21:00")}, shows_past=True),
-    # --- Clubspire -------------------------------------------------------
-    Venue("skysport", "Sky Sport City Prosek", "clubspire", {"host": "rezervace.skysportcity.cz", "tab": 0}),
     # --- CourtyONE (public Next.js server action) ------------------------
     Venue("onepadel", "One Padel Zličín", "courtyone",
           {"host": "onepadel.cz", "tenant": "onepadel", "venue": "praha-zlicin", "hours": ("07:00", "24:00")},
           shows_past=True),
     # --- bookaball (public guest booking wizard) -------------------------
     Venue("dzus", "Padel Džus", "bookaball", {"host": "padeldzus.bookaball.com", "location": 90}),
-    # --- iSportSystem (public /api/get-times.php; HTML pages are behind Cloudflare)
-    isport("cpa", "CPA Arena (Czech Padel Academy)", "padelautomat", 1),
+    # --- iSportSystem (public /api/get-times.php)
+    isport("cpa", "Padel Automat Čakovice", "padelautomat", 1),
     isport("forpadel", "For Padel Zdiměřice", "forpadel", 1),
     isport("modrany", "LTC Modřany 2005", "tenismodrany", 8),
     isport("radotin", "Padel Radotín", "padelradotin", 1),
     isport("plechovka", "PLECHOVKA Dubeč", "plechovka", 20, exclude=["náhradník"]),
     isport("vestec", "Tenis Centrum HEAD Vestec", "teniscentrum", 13),
     isport("thecourt", "The Court", "thecourt", 1),
-    # --- home connection only: these refuse GitHub Actions IPs ------------
-    Venue("spoje", "Padel Club Spoje", "playtomic",
-          {"slug": "padel-club-spoje", "tenant_id": "61e73f55-98c6-405f-ac6b-e2677af5905f"}, where="home"),
-    Venue("pisecna", "Tenis & Padel klub Písečná", "playtomic",
-          {"slug": "tenis-a-padel-klub-pisecna", "tenant_id": "33257960-acca-4aa4-9f77-b6e5ab56f3e5"}, where="home"),
+    isport("mokropsy", "TC Mokropsy", "tenisclub-mokropsy", 13),
+    # --- fetched from a home connection (see scripts/home-scrape.sh) ------
+    # Own booking site since leaving Playtomic in October 2026.
+    Venue("spoje", "Padel Club Spoje", "tjspoje", {"sport": "padel"}, where="home"),
+    # Moved from Clubspire to iSportSystem on 2026-11-16. Only pickleball and halls are
+    # listed there so far; padel is picked up once a "padel" tab appears.
+    Venue("skysport", "Sky Sport City Prosek", "isportsystem",
+          {"host": "skysportcity", "sport_tab": "padel"}, where="home"),
     Venue("wilson", "Wilson Tenis Centrum", "jdemenato", {"slug": "wilson-tenis-centrum"},
           shows_past=True, where="home"),
     # Padel is booked on jdemenato, not on the club's rogeronline grid.
-    Venue("sparta", "TK Sparta Praha", "jdemenato", {"slug": "tk-sparta-praha"}, shows_past=True, where="home"),
+    # The club's own jdemenato page has been gone since December 2026; the portal listing
+    # is the same calendar.
+    Venue("sparta", "TK Sparta Praha", "jdemenato", {"page": "portalsearchcalendar/517784087/TK-Sparta-Praha"},
+          shows_past=True, where="home"),
     # --- not available without the club's help ----------------------------
-    Venue("slavia", "PADEL Slavia Praha", "slavia", {"exclude": "Dětský"},
-          disabled="WEDOS bot protection blocks automated requests; needs the club to allowlist us or share data"),
+    Venue("pisecna", "Tenis & Padel klub Písečná", "playtomic",
+          {"slug": "tenis-a-padel-klub-pisecna", "tenant_id": "33257960-acca-4aa4-9f77-b6e5ab56f3e5"},
+          disabled="Availability integration in progress"),
+    Venue("kolovraty", "TK Sport Kolovraty", "playtomic", {},
+          disabled="Availability integration in progress"),
+    # Padelmanie has approved this read-only rendering of its anonymous public calendar.
+    Venue("padelmanie", "Padelmanie Chodov", "reservanto", {
+        "url": "https://booking.reservanto.cz/Modal/?id=24706&seg=1029&sId=113217&sIds=113217",
+    }),
+    Venue("jeremi", "Padel - Jeremi", "unknown", {},
+          disabled="Booking source integration in progress"),
+    # The official grid is public.  In the 2026/27 winter season it accepts
+    # bookings only from 10:00 to 20:00; closed hours otherwise look booked.
+    Venue("slavia", "PADEL Slavia Praha", "slavia",
+          {"exclude": "Dětský", "hours": ("10:00", "20:00")}),
     Venue("hector", "HECTOR Sport Centre & Restaurant", "r2s", {},
-          disabled="R2S calendar is visible only after login; needs the club to share data"),
+          disabled="Availability integration in progress"),
 ]

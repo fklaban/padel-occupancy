@@ -151,7 +151,7 @@ function render() {
   $("#t-top-n").textContent = ranked[0] ? pct(ranked[0].occ) + " occupied" : "";
   const live = DATA.venues.filter(v => !v.disabled).length;
   $("#t-cov").textContent = `${live} of ${DATA.venues.length}`;
-  $("#t-cov-n").textContent = live < DATA.venues.length ? "the rest need the club's help — see table" : "all venues";
+  $("#t-cov-n").textContent = live < DATA.venues.length ? "the rest are being integrated — see table" : "all venues";
 
   drawBars(ranked, names, venue);
   drawLine(sel, venue ? names[venue] : "All tracked venues");
@@ -248,7 +248,7 @@ function drawHeat(venue) {
 function drawTable(byVenue) {
   const rows = [...DATA.venues].sort((a, b) => (!!a.disabled - !!b.disabled) || a.name.localeCompare(b.name));
   const status = v => {
-    if (v.disabled) return `<span class="status"><span class="dot" style="background:var(--muted)"></span>Not tracked</span><div class="why">${v.disabled}</div>`;
+    if (v.disabled) return `<span class="status"><span class="dot" style="background:var(--muted)"></span>Integration in progress</span><div class="why">${v.disabled}</div>`;
     const lr = v.last_run;
     if (!lr) return `<span class="status"><span class="dot" style="background:var(--muted)"></span>Waiting for first run</span>`;
     if (lr.result === "ok") return `<span class="status"><span class="dot" style="background:var(--good)"></span>OK</span><div class="why">last run ${lr.at.replace("T", " ").slice(0, 16)}</div>`;
@@ -264,7 +264,8 @@ fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   $("#sub").textContent = dates.length
     ? `${dates.length} day${dates.length > 1 ? "s" : ""} of data (${dates[0]} → ${dates[dates.length - 1]}) · updated ${d.generated_at.replace("T", " ").slice(0, 16)}`
     : "No data collected yet.";
-  for (const v of d.venues.filter(v => !v.disabled).sort((a, b) => a.name.localeCompare(b.name)))
+  // Venues we stopped fetching stay selectable as long as they have history.
+  for (const v of d.venues.filter(v => !v.disabled || d.daily.some(r => r.venue === v.id)).sort((a, b) => a.name.localeCompare(b.name)))
     $("#venue").insertAdjacentHTML("beforeend", `<option value="${v.id}">${v.name}</option>`);
   $("#range").onchange = $("#venue").onchange = render;
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);

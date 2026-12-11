@@ -1,6 +1,6 @@
 date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-03,cisarska,Areál Císařská louka,3,72,59,0.8194
-2026-10-03,cpa,CPA Arena (Czech Padel Academy),2,50,24,0.4800
+2026-10-03,cpa,Padel Automat Čakovice,2,50,24,0.4800
 2026-10-03,dzus,Padel Džus,4,104,76,0.7308
 2026-10-03,forpadel,For Padel Zdiměřice,4,96,30,0.3125
 2026-10-03,hagibor,Hagibor Padel Bohemians,1,30,10,0.3333
@@ -19,7 +19,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-03,vestec,Tenis Centrum HEAD Vestec,4,112,41,0.3661
 2026-10-03,wilson,Wilson Tenis Centrum,2,46,6,0.1304
 2026-10-04,cisarska,Areál Císařská louka,3,72,53,0.7361
-2026-10-04,cpa,CPA Arena (Czech Padel Academy),2,62,34,0.5484
+2026-10-04,cpa,Padel Automat Čakovice,2,62,34,0.5484
 2026-10-04,dzus,Padel Džus,4,120,90,0.7500
 2026-10-04,forpadel,For Padel Zdiměřice,4,112,85,0.7589
 2026-10-04,hagibor,Hagibor Padel Bohemians,1,30,7,0.2333
@@ -38,7 +38,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-04,vestec,Tenis Centrum HEAD Vestec,5,146,91,0.6233
 2026-10-04,wilson,Wilson Tenis Centrum,2,60,5,0.0833
 2026-10-05,cisarska,Areál Císařská louka,3,72,4,0.0556
-2026-10-05,cpa,CPA Arena (Czech Padel Academy),2,62,33,0.5323
+2026-10-05,cpa,Padel Automat Čakovice,2,62,33,0.5323
 2026-10-05,dzus,Padel Džus,4,128,59,0.4609
 2026-10-05,forpadel,For Padel Zdiměřice,4,112,22,0.1964
 2026-10-05,hagibor,Hagibor Padel Bohemians,1,30,9,0.3000
@@ -57,7 +57,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-05,vestec,Tenis Centrum HEAD Vestec,4,136,58,0.4265
 2026-10-05,wilson,Wilson Tenis Centrum,2,60,2,0.0333
 2026-10-06,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-06,cpa,CPA Arena (Czech Padel Academy),2,62,35,0.5645
+2026-10-06,cpa,Padel Automat Čakovice,2,62,35,0.5645
 2026-10-06,dzus,Padel Džus,4,128,86,0.6719
 2026-10-06,forpadel,For Padel Zdiměřice,4,112,21,0.1875
 2026-10-06,hagibor,Hagibor Padel Bohemians,1,30,12,0.4000
@@ -76,7 +76,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-06,vestec,Tenis Centrum HEAD Vestec,4,136,73,0.5368
 2026-10-06,wilson,Wilson Tenis Centrum,2,60,5,0.0833
 2026-10-07,cisarska,Areál Císařská louka,3,72,4,0.0556
-2026-10-07,cpa,CPA Arena (Czech Padel Academy),2,38,21,0.5526
+2026-10-07,cpa,Padel Automat Čakovice,2,38,21,0.5526
 2026-10-07,dzus,Padel Džus,4,80,51,0.6375
 2026-10-07,forpadel,For Padel Zdiměřice,4,72,21,0.2917
 2026-10-07,hagibor,Hagibor Padel Bohemians,1,30,21,0.7000
@@ -95,7 +95,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-07,vestec,Tenis Centrum HEAD Vestec,4,88,53,0.6023
 2026-10-07,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-08,cisarska,Areál Císařská louka,3,72,4,0.0556
-2026-10-08,cpa,CPA Arena (Czech Padel Academy),2,62,36,0.5806
+2026-10-08,cpa,Padel Automat Čakovice,2,62,36,0.5806
 2026-10-08,dzus,Padel Džus,4,109,65,0.5963
 2026-10-08,forpadel,For Padel Zdiměřice,4,112,10,0.0893
 2026-10-08,hagibor,Hagibor Padel Bohemians,1,30,4,0.1333
@@ -114,7 +114,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-08,vestec,Tenis Centrum HEAD Vestec,4,136,79,0.5809
 2026-10-08,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-09,cisarska,Areál Císařská louka,3,72,3,0.0417
-2026-10-09,cpa,CPA Arena (Czech Padel Academy),2,62,29,0.4677
+2026-10-09,cpa,Padel Automat Čakovice,2,62,29,0.4677
 2026-10-09,dzus,Padel Džus,4,128,84,0.6562
 2026-10-09,forpadel,For Padel Zdiměřice,4,112,21,0.1875
 2026-10-09,hagibor,Hagibor Padel Bohemians,1,30,5,0.1667
@@ -133,7 +133,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-09,vestec,Tenis Centrum HEAD Vestec,4,136,92,0.6765
 2026-10-09,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-10,cisarska,Areál Císařská louka,3,72,3,0.0417
-2026-10-10,cpa,CPA Arena (Czech Padel Academy),2,38,20,0.5263
+2026-10-10,cpa,Padel Automat Čakovice,2,38,20,0.5263
 2026-10-10,dzus,Padel Džus,4,80,46,0.5750
 2026-10-10,forpadel,For Padel Zdiměřice,4,72,0,0.0000
 2026-10-10,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -151,7 +151,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-10,vestec,Tenis Centrum HEAD Vestec,4,88,67,0.7614
 2026-10-10,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-11,cisarska,Areál Císařská louka,3,72,21,0.2917
-2026-10-11,cpa,CPA Arena (Czech Padel Academy),2,62,49,0.7903
+2026-10-11,cpa,Padel Automat Čakovice,2,62,49,0.7903
 2026-10-11,dzus,Padel Džus,4,120,107,0.8917
 2026-10-11,forpadel,For Padel Zdiměřice,4,112,17,0.1518
 2026-10-11,hagibor,Hagibor Padel Bohemians,1,30,3,0.1000
@@ -169,7 +169,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-11,vestec,Tenis Centrum HEAD Vestec,4,136,104,0.7647
 2026-10-11,wilson,Wilson Tenis Centrum,2,60,5,0.0833
 2026-10-12,cisarska,Areál Císařská louka,3,72,2,0.0278
-2026-10-12,cpa,CPA Arena (Czech Padel Academy),2,62,33,0.5323
+2026-10-12,cpa,Padel Automat Čakovice,2,62,33,0.5323
 2026-10-12,dzus,Padel Džus,4,128,63,0.4922
 2026-10-12,forpadel,For Padel Zdiměřice,4,112,10,0.0893
 2026-10-12,hagibor,Hagibor Padel Bohemians,1,30,5,0.1667
@@ -187,7 +187,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-12,vestec,Tenis Centrum HEAD Vestec,4,136,59,0.4338
 2026-10-12,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-13,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-13,cpa,CPA Arena (Czech Padel Academy),2,62,38,0.6129
+2026-10-13,cpa,Padel Automat Čakovice,2,62,38,0.6129
 2026-10-13,dzus,Padel Džus,4,128,81,0.6328
 2026-10-13,forpadel,For Padel Zdiměřice,4,112,17,0.1518
 2026-10-13,hagibor,Hagibor Padel Bohemians,1,30,12,0.4000
@@ -205,7 +205,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-13,vestec,Tenis Centrum HEAD Vestec,4,136,71,0.5221
 2026-10-13,wilson,Wilson Tenis Centrum,2,60,2,0.0333
 2026-10-14,cisarska,Areál Císařská louka,3,72,2,0.0278
-2026-10-14,cpa,CPA Arena (Czech Padel Academy),2,62,30,0.4839
+2026-10-14,cpa,Padel Automat Čakovice,2,62,30,0.4839
 2026-10-14,dzus,Padel Džus,4,128,58,0.4531
 2026-10-14,forpadel,For Padel Zdiměřice,4,112,8,0.0714
 2026-10-14,hagibor,Hagibor Padel Bohemians,1,30,8,0.2667
@@ -223,7 +223,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-14,vestec,Tenis Centrum HEAD Vestec,4,136,71,0.5221
 2026-10-14,wilson,Wilson Tenis Centrum,2,60,3,0.0500
 2026-10-15,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-15,cpa,CPA Arena (Czech Padel Academy),3,93,33,0.3548
+2026-10-15,cpa,Padel Automat Čakovice,3,93,33,0.3548
 2026-10-15,dzus,Padel Džus,4,128,82,0.6406
 2026-10-15,forpadel,For Padel Zdiměřice,4,112,13,0.1161
 2026-10-15,hagibor,Hagibor Padel Bohemians,1,30,20,0.6667
@@ -241,7 +241,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-15,vestec,Tenis Centrum HEAD Vestec,4,136,73,0.5368
 2026-10-15,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-16,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-16,cpa,CPA Arena (Czech Padel Academy),3,69,25,0.3623
+2026-10-16,cpa,Padel Automat Čakovice,3,69,25,0.3623
 2026-10-16,dzus,Padel Džus,4,96,64,0.6667
 2026-10-16,forpadel,For Padel Zdiměřice,4,88,14,0.1591
 2026-10-16,hagibor,Hagibor Padel Bohemians,1,30,15,0.5000
@@ -259,7 +259,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-16,vestec,Tenis Centrum HEAD Vestec,4,104,52,0.5000
 2026-10-16,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-17,cisarska,Areál Císařská louka,3,72,17,0.2361
-2026-10-17,cpa,CPA Arena (Czech Padel Academy),3,93,29,0.3118
+2026-10-17,cpa,Padel Automat Čakovice,3,93,29,0.3118
 2026-10-17,dzus,Padel Džus,4,120,107,0.8917
 2026-10-17,forpadel,For Padel Zdiměřice,4,112,10,0.0893
 2026-10-17,hagibor,Hagibor Padel Bohemians,1,30,6,0.2000
@@ -277,7 +277,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-17,vestec,Tenis Centrum HEAD Vestec,4,136,85,0.6250
 2026-10-17,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-18,cisarska,Areál Císařská louka,3,72,22,0.3056
-2026-10-18,cpa,CPA Arena (Czech Padel Academy),3,93,50,0.5376
+2026-10-18,cpa,Padel Automat Čakovice,3,93,50,0.5376
 2026-10-18,dzus,Padel Džus,4,120,102,0.8500
 2026-10-18,forpadel,For Padel Zdiměřice,4,112,14,0.1250
 2026-10-18,hagibor,Hagibor Padel Bohemians,1,30,9,0.3000
@@ -295,7 +295,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-18,vestec,Tenis Centrum HEAD Vestec,4,136,103,0.7574
 2026-10-18,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-19,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-19,cpa,CPA Arena (Czech Padel Academy),3,63,33,0.5238
+2026-10-19,cpa,Padel Automat Čakovice,3,63,33,0.5238
 2026-10-19,dzus,Padel Džus,4,88,64,0.7273
 2026-10-19,forpadel,For Padel Zdiměřice,4,80,8,0.1000
 2026-10-19,hagibor,Hagibor Padel Bohemians,1,30,5,0.1667
@@ -313,7 +313,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-19,vestec,Tenis Centrum HEAD Vestec,5,113,71,0.6283
 2026-10-19,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-20,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-20,cpa,CPA Arena (Czech Padel Academy),3,93,38,0.4086
+2026-10-20,cpa,Padel Automat Čakovice,3,93,38,0.4086
 2026-10-20,dzus,Padel Džus,4,128,70,0.5469
 2026-10-20,forpadel,For Padel Zdiměřice,4,112,7,0.0625
 2026-10-20,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -331,7 +331,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-20,vestec,Tenis Centrum HEAD Vestec,5,165,103,0.6242
 2026-10-20,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-21,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-21,cpa,CPA Arena (Czech Padel Academy),3,93,28,0.3011
+2026-10-21,cpa,Padel Automat Čakovice,3,93,28,0.3011
 2026-10-21,dzus,Padel Džus,4,128,93,0.7266
 2026-10-21,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-10-21,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -349,7 +349,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-21,vestec,Tenis Centrum HEAD Vestec,5,170,86,0.5059
 2026-10-21,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-22,cisarska,Areál Císařská louka,3,72,6,0.0833
-2026-10-22,cpa,CPA Arena (Czech Padel Academy),3,93,30,0.3226
+2026-10-22,cpa,Padel Automat Čakovice,3,93,30,0.3226
 2026-10-22,dzus,Padel Džus,4,128,81,0.6328
 2026-10-22,forpadel,For Padel Zdiměřice,4,112,11,0.0982
 2026-10-22,hagibor,Hagibor Padel Bohemians,1,30,3,0.1000
@@ -367,7 +367,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-22,vestec,Tenis Centrum HEAD Vestec,5,170,105,0.6176
 2026-10-22,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-23,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-23,cpa,CPA Arena (Czech Padel Academy),3,93,37,0.3978
+2026-10-23,cpa,Padel Automat Čakovice,3,93,37,0.3978
 2026-10-23,dzus,Padel Džus,4,128,96,0.7500
 2026-10-23,forpadel,For Padel Zdiměřice,4,112,3,0.0268
 2026-10-23,hagibor,Hagibor Padel Bohemians,1,30,5,0.1667
@@ -385,7 +385,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-23,vestec,Tenis Centrum HEAD Vestec,5,170,94,0.5529
 2026-10-23,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-24,cisarska,Areál Císařská louka,3,72,13,0.1806
-2026-10-24,cpa,CPA Arena (Czech Padel Academy),3,69,31,0.4493
+2026-10-24,cpa,Padel Automat Čakovice,3,69,31,0.4493
 2026-10-24,dzus,Padel Džus,4,96,92,0.9583
 2026-10-24,forpadel,For Padel Zdiměřice,4,88,3,0.0341
 2026-10-24,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -403,7 +403,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-24,vestec,Tenis Centrum HEAD Vestec,5,130,68,0.5231
 2026-10-24,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-25,cisarska,Areál Císařská louka,3,72,2,0.0278
-2026-10-25,cpa,CPA Arena (Czech Padel Academy),3,72,35,0.4861
+2026-10-25,cpa,Padel Automat Čakovice,3,72,35,0.4861
 2026-10-25,dzus,Padel Džus,4,100,92,0.9200
 2026-10-25,forpadel,For Padel Zdiměřice,4,92,0,0.0000
 2026-10-25,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -421,7 +421,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-25,vestec,Tenis Centrum HEAD Vestec,5,135,97,0.7185
 2026-10-25,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-26,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-26,cpa,CPA Arena (Czech Padel Academy),3,66,31,0.4697
+2026-10-26,cpa,Padel Automat Čakovice,3,66,31,0.4697
 2026-10-26,dzus,Padel Džus,4,92,66,0.7174
 2026-10-26,forpadel,For Padel Zdiměřice,4,84,0,0.0000
 2026-10-26,hagibor,Hagibor Padel Bohemians,1,30,5,0.1667
@@ -439,7 +439,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-26,vestec,Tenis Centrum HEAD Vestec,5,125,66,0.5280
 2026-10-26,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-27,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-27,cpa,CPA Arena (Czech Padel Academy),2,46,21,0.4565
+2026-10-27,cpa,Padel Automat Čakovice,2,46,21,0.4565
 2026-10-27,dzus,Padel Džus,4,128,100,0.7812
 2026-10-27,forpadel,For Padel Zdiměřice,4,112,4,0.0357
 2026-10-27,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -457,7 +457,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-27,vestec,Tenis Centrum HEAD Vestec,5,130,73,0.5615
 2026-10-27,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-28,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-10-28,cpa,CPA Arena (Czech Padel Academy),2,62,29,0.4677
+2026-10-28,cpa,Padel Automat Čakovice,2,62,29,0.4677
 2026-10-28,dzus,Padel Džus,4,128,114,0.8906
 2026-10-28,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-10-28,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -475,7 +475,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-28,vestec,Tenis Centrum HEAD Vestec,5,170,139,0.8176
 2026-10-28,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-29,cisarska,Areál Císařská louka,3,72,12,0.1667
-2026-10-29,cpa,CPA Arena (Czech Padel Academy),2,42,18,0.4286
+2026-10-29,cpa,Padel Automat Čakovice,2,42,18,0.4286
 2026-10-29,dzus,Padel Džus,4,88,62,0.7045
 2026-10-29,forpadel,For Padel Zdiměřice,4,80,0,0.0000
 2026-10-29,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -493,7 +493,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-29,vestec,Tenis Centrum HEAD Vestec,5,120,65,0.5417
 2026-10-29,wilson,Wilson Tenis Centrum,2,60,3,0.0500
 2026-10-30,cisarska,Areál Císařská louka,3,72,12,0.1667
-2026-10-30,cpa,CPA Arena (Czech Padel Academy),2,42,17,0.4048
+2026-10-30,cpa,Padel Automat Čakovice,2,42,17,0.4048
 2026-10-30,dzus,Padel Džus,4,88,66,0.7500
 2026-10-30,forpadel,For Padel Zdiměřice,4,80,2,0.0250
 2026-10-30,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -511,7 +511,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-30,vestec,Tenis Centrum HEAD Vestec,5,120,43,0.3583
 2026-10-30,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-10-31,cisarska,Areál Císařská louka,3,72,60,0.8333
-2026-10-31,cpa,CPA Arena (Czech Padel Academy),2,62,34,0.5484
+2026-10-31,cpa,Padel Automat Čakovice,2,62,34,0.5484
 2026-10-31,dzus,Padel Džus,4,120,102,0.8500
 2026-10-31,forpadel,For Padel Zdiměřice,4,112,5,0.0446
 2026-10-31,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -528,7 +528,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-10-31,thecourt,The Court,2,68,8,0.1176
 2026-10-31,vestec,Tenis Centrum HEAD Vestec,5,170,94,0.5529
 2026-10-31,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-01,cpa,CPA Arena (Czech Padel Academy),2,62,30,0.4839
+2026-11-01,cpa,Padel Automat Čakovice,2,62,30,0.4839
 2026-11-01,dzus,Padel Džus,4,120,91,0.7583
 2026-11-01,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-01,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -546,7 +546,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-01,vestec,Tenis Centrum HEAD Vestec,5,170,114,0.6706
 2026-11-01,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-02,cisarska,Areál Císařská louka,3,72,5,0.0694
-2026-11-02,cpa,CPA Arena (Czech Padel Academy),2,62,33,0.5323
+2026-11-02,cpa,Padel Automat Čakovice,2,62,33,0.5323
 2026-11-02,dzus,Padel Džus,4,128,59,0.4609
 2026-11-02,forpadel,For Padel Zdiměřice,4,112,2,0.0179
 2026-11-02,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -564,7 +564,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-02,vestec,Tenis Centrum HEAD Vestec,5,170,62,0.3647
 2026-11-02,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-03,cisarska,Areál Císařská louka,3,72,7,0.0972
-2026-11-03,cpa,CPA Arena (Czech Padel Academy),2,38,27,0.7105
+2026-11-03,cpa,Padel Automat Čakovice,2,38,27,0.7105
 2026-11-03,dzus,Padel Džus,4,80,63,0.7875
 2026-11-03,forpadel,For Padel Zdiměřice,4,72,0,0.0000
 2026-11-03,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -582,7 +582,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-03,vestec,Tenis Centrum HEAD Vestec,5,110,62,0.5636
 2026-11-03,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-04,cisarska,Areál Císařská louka,3,72,15,0.2083
-2026-11-04,cpa,CPA Arena (Czech Padel Academy),2,62,38,0.6129
+2026-11-04,cpa,Padel Automat Čakovice,2,62,38,0.6129
 2026-11-04,dzus,Padel Džus,4,128,86,0.6719
 2026-11-04,forpadel,For Padel Zdiměřice,4,112,2,0.0179
 2026-11-04,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -600,7 +600,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-04,vestec,Tenis Centrum HEAD Vestec,5,170,101,0.5941
 2026-11-04,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-05,cisarska,Areál Císařská louka,3,72,2,0.0278
-2026-11-05,cpa,CPA Arena (Czech Padel Academy),2,62,38,0.6129
+2026-11-05,cpa,Padel Automat Čakovice,2,62,38,0.6129
 2026-11-05,dzus,Padel Džus,4,128,88,0.6875
 2026-11-05,forpadel,For Padel Zdiměřice,4,112,5,0.0446
 2026-11-05,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -618,7 +618,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-05,vestec,Tenis Centrum HEAD Vestec,5,170,115,0.6765
 2026-11-05,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-06,cisarska,Areál Císařská louka,3,72,15,0.2083
-2026-11-06,cpa,CPA Arena (Czech Padel Academy),2,62,41,0.6613
+2026-11-06,cpa,Padel Automat Čakovice,2,62,41,0.6613
 2026-11-06,dzus,Padel Džus,4,128,122,0.9531
 2026-11-06,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-06,hagibor,Hagibor Padel Bohemians,1,30,4,0.1333
@@ -636,7 +636,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-06,vestec,Tenis Centrum HEAD Vestec,5,170,102,0.6000
 2026-11-06,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-07,cisarska,Areál Císařská louka,3,72,9,0.1250
-2026-11-07,cpa,CPA Arena (Czech Padel Academy),2,62,29,0.4677
+2026-11-07,cpa,Padel Automat Čakovice,2,62,29,0.4677
 2026-11-07,dzus,Padel Džus,4,120,95,0.7917
 2026-11-07,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-07,hagibor,Hagibor Padel Bohemians,1,30,1,0.0333
@@ -653,7 +653,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-07,thecourt,The Court,2,68,5,0.0735
 2026-11-07,vestec,Tenis Centrum HEAD Vestec,5,170,121,0.7118
 2026-11-07,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-08,cpa,CPA Arena (Czech Padel Academy),2,62,49,0.7903
+2026-11-08,cpa,Padel Automat Čakovice,2,62,49,0.7903
 2026-11-08,dzus,Padel Džus,4,120,110,0.9167
 2026-11-08,forpadel,For Padel Zdiměřice,4,112,4,0.0357
 2026-11-08,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -671,7 +671,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-08,vestec,Tenis Centrum HEAD Vestec,5,170,126,0.7412
 2026-11-08,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-09,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-09,cpa,CPA Arena (Czech Padel Academy),2,62,40,0.6452
+2026-11-09,cpa,Padel Automat Čakovice,2,62,40,0.6452
 2026-11-09,dzus,Padel Džus,4,128,79,0.6172
 2026-11-09,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-09,hagibor,Hagibor Padel Bohemians,1,30,3,0.1000
@@ -689,7 +689,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-09,vestec,Tenis Centrum HEAD Vestec,5,170,86,0.5059
 2026-11-09,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-10,cisarska,Areál Císařská louka,3,72,8,0.1111
-2026-11-10,cpa,CPA Arena (Czech Padel Academy),2,36,26,0.7222
+2026-11-10,cpa,Padel Automat Čakovice,2,36,26,0.7222
 2026-11-10,dzus,Padel Džus,4,76,61,0.8026
 2026-11-10,forpadel,For Padel Zdiměřice,4,68,0,0.0000
 2026-11-10,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -707,7 +707,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-10,vestec,Tenis Centrum HEAD Vestec,5,105,73,0.6952
 2026-11-10,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-11,cisarska,Areál Císařská louka,3,72,4,0.0556
-2026-11-11,cpa,CPA Arena (Czech Padel Academy),2,62,34,0.5484
+2026-11-11,cpa,Padel Automat Čakovice,2,62,34,0.5484
 2026-11-11,dzus,Padel Džus,4,128,99,0.7734
 2026-11-11,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-11,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -725,7 +725,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-11,vestec,Tenis Centrum HEAD Vestec,5,170,110,0.6471
 2026-11-11,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-12,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-12,cpa,CPA Arena (Czech Padel Academy),2,62,32,0.5161
+2026-11-12,cpa,Padel Automat Čakovice,2,62,32,0.5161
 2026-11-12,dzus,Padel Džus,4,128,107,0.8359
 2026-11-12,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-12,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -743,7 +743,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-12,vestec,Tenis Centrum HEAD Vestec,5,170,110,0.6471
 2026-11-12,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-13,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-13,cpa,CPA Arena (Czech Padel Academy),2,62,36,0.5806
+2026-11-13,cpa,Padel Automat Čakovice,2,62,36,0.5806
 2026-11-13,dzus,Padel Džus,4,128,98,0.7656
 2026-11-13,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-13,hagibor,Hagibor Padel Bohemians,1,30,3,0.1000
@@ -761,7 +761,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-13,vestec,Tenis Centrum HEAD Vestec,5,170,116,0.6824
 2026-11-13,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-14,cisarska,Areál Císařská louka,3,72,17,0.2361
-2026-11-14,cpa,CPA Arena (Czech Padel Academy),2,61,19,0.3115
+2026-11-14,cpa,Padel Automat Čakovice,2,61,19,0.3115
 2026-11-14,dzus,Padel Džus,4,120,110,0.9167
 2026-11-14,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-14,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -778,7 +778,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-14,thecourt,The Court,2,68,6,0.0882
 2026-11-14,vestec,Tenis Centrum HEAD Vestec,5,170,83,0.4882
 2026-11-14,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-15,cpa,CPA Arena (Czech Padel Academy),2,38,31,0.8158
+2026-11-15,cpa,Padel Automat Čakovice,2,38,31,0.8158
 2026-11-15,dzus,Padel Džus,4,80,69,0.8625
 2026-11-15,forpadel,For Padel Zdiměřice,4,72,2,0.0278
 2026-11-15,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -796,7 +796,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-15,vestec,Tenis Centrum HEAD Vestec,5,110,76,0.6909
 2026-11-15,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-16,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-16,cpa,CPA Arena (Czech Padel Academy),2,62,37,0.5968
+2026-11-16,cpa,Padel Automat Čakovice,2,62,37,0.5968
 2026-11-16,dzus,Padel Džus,4,128,84,0.6562
 2026-11-16,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-16,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -813,7 +813,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-16,vestec,Tenis Centrum HEAD Vestec,5,160,99,0.6188
 2026-11-16,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-17,cisarska,Areál Císařská louka,3,72,57,0.7917
-2026-11-17,cpa,CPA Arena (Czech Padel Academy),2,32,28,0.8750
+2026-11-17,cpa,Padel Automat Čakovice,2,32,28,0.8750
 2026-11-17,dzus,Padel Džus,4,68,60,0.8824
 2026-11-17,forpadel,For Padel Zdiměřice,4,60,0,0.0000
 2026-11-17,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -830,7 +830,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-17,vestec,Tenis Centrum HEAD Vestec,5,95,78,0.8211
 2026-11-17,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-18,cisarska,Areál Císařská louka,3,72,5,0.0694
-2026-11-18,cpa,CPA Arena (Czech Padel Academy),2,34,30,0.8824
+2026-11-18,cpa,Padel Automat Čakovice,2,34,30,0.8824
 2026-11-18,dzus,Padel Džus,4,72,68,0.9444
 2026-11-18,forpadel,For Padel Zdiměřice,4,64,0,0.0000
 2026-11-18,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -846,7 +846,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-18,vestec,Tenis Centrum HEAD Vestec,5,100,72,0.7200
 2026-11-18,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-19,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-19,cpa,CPA Arena (Czech Padel Academy),2,62,39,0.6290
+2026-11-19,cpa,Padel Automat Čakovice,2,62,39,0.6290
 2026-11-19,dzus,Padel Džus,4,128,92,0.7188
 2026-11-19,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-19,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -862,7 +862,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-19,vestec,Tenis Centrum HEAD Vestec,5,170,90,0.5294
 2026-11-19,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-20,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-20,cpa,CPA Arena (Czech Padel Academy),2,62,40,0.6452
+2026-11-20,cpa,Padel Automat Čakovice,2,62,40,0.6452
 2026-11-20,dzus,Padel Džus,4,126,108,0.8571
 2026-11-20,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-20,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -877,7 +877,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-20,thecourt,The Court,2,68,16,0.2353
 2026-11-20,vestec,Tenis Centrum HEAD Vestec,5,170,134,0.7882
 2026-11-20,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-21,cpa,CPA Arena (Czech Padel Academy),2,62,33,0.5323
+2026-11-21,cpa,Padel Automat Čakovice,2,62,33,0.5323
 2026-11-21,dzus,Padel Džus,4,120,114,0.9500
 2026-11-21,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-21,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -892,7 +892,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-21,thecourt,The Court,2,68,21,0.3088
 2026-11-21,vestec,Tenis Centrum HEAD Vestec,5,170,113,0.6647
 2026-11-21,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-22,cpa,CPA Arena (Czech Padel Academy),2,62,48,0.7742
+2026-11-22,cpa,Padel Automat Čakovice,2,62,48,0.7742
 2026-11-22,dzus,Padel Džus,4,120,112,0.9333
 2026-11-22,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-22,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -908,7 +908,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-22,vestec,Tenis Centrum HEAD Vestec,5,160,128,0.8000
 2026-11-22,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-23,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-23,cpa,CPA Arena (Czech Padel Academy),2,62,36,0.5806
+2026-11-23,cpa,Padel Automat Čakovice,2,62,36,0.5806
 2026-11-23,dzus,Padel Džus,4,128,87,0.6797
 2026-11-23,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-23,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -924,7 +924,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-23,vestec,Tenis Centrum HEAD Vestec,5,160,86,0.5375
 2026-11-23,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-24,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-24,cpa,CPA Arena (Czech Padel Academy),2,62,29,0.4677
+2026-11-24,cpa,Padel Automat Čakovice,2,62,29,0.4677
 2026-11-24,dzus,Padel Džus,4,128,81,0.6328
 2026-11-24,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-24,hagibor,Hagibor Padel Bohemians,1,30,2,0.0667
@@ -940,7 +940,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-24,vestec,Tenis Centrum HEAD Vestec,5,160,97,0.6062
 2026-11-24,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-25,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-25,cpa,CPA Arena (Czech Padel Academy),2,62,37,0.5968
+2026-11-25,cpa,Padel Automat Čakovice,2,62,37,0.5968
 2026-11-25,dzus,Padel Džus,4,128,81,0.6328
 2026-11-25,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-25,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -956,7 +956,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-25,vestec,Tenis Centrum HEAD Vestec,5,165,115,0.6970
 2026-11-25,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-26,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-26,cpa,CPA Arena (Czech Padel Academy),2,62,33,0.5323
+2026-11-26,cpa,Padel Automat Čakovice,2,62,33,0.5323
 2026-11-26,dzus,Padel Džus,4,128,92,0.7188
 2026-11-26,forpadel,For Padel Zdiměřice,4,112,2,0.0179
 2026-11-26,hagibor,Hagibor Padel Bohemians,1,30,3,0.1000
@@ -972,7 +972,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-26,vestec,Tenis Centrum HEAD Vestec,5,160,97,0.6062
 2026-11-26,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-27,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-27,cpa,CPA Arena (Czech Padel Academy),2,30,27,0.9000
+2026-11-27,cpa,Padel Automat Čakovice,2,30,27,0.9000
 2026-11-27,dzus,Padel Džus,4,64,53,0.8281
 2026-11-27,forpadel,For Padel Zdiměřice,4,56,0,0.0000
 2026-11-27,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -987,7 +987,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-27,thecourt,The Court,2,36,9,0.2500
 2026-11-27,vestec,Tenis Centrum HEAD Vestec,5,90,60,0.6667
 2026-11-27,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-28,cpa,CPA Arena (Czech Padel Academy),2,34,9,0.2647
+2026-11-28,cpa,Padel Automat Čakovice,2,34,9,0.2647
 2026-11-28,dzus,Padel Džus,4,72,60,0.8333
 2026-11-28,forpadel,For Padel Zdiměřice,4,64,0,0.0000
 2026-11-28,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1002,7 +1002,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-28,thecourt,The Court,2,40,9,0.2250
 2026-11-28,vestec,Tenis Centrum HEAD Vestec,5,100,55,0.5500
 2026-11-28,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-11-29,cpa,CPA Arena (Czech Padel Academy),2,62,28,0.4516
+2026-11-29,cpa,Padel Automat Čakovice,2,62,28,0.4516
 2026-11-29,dzus,Padel Džus,4,120,109,0.9083
 2026-11-29,forpadel,For Padel Zdiměřice,4,112,2,0.0179
 2026-11-29,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1018,7 +1018,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-29,vestec,Tenis Centrum HEAD Vestec,5,155,121,0.7806
 2026-11-29,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-11-30,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-11-30,cpa,CPA Arena (Czech Padel Academy),2,62,34,0.5484
+2026-11-30,cpa,Padel Automat Čakovice,2,62,34,0.5484
 2026-11-30,dzus,Padel Džus,4,128,69,0.5391
 2026-11-30,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-11-30,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1034,7 +1034,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-11-30,vestec,Tenis Centrum HEAD Vestec,5,170,88,0.5176
 2026-11-30,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-01,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-01,cpa,CPA Arena (Czech Padel Academy),2,60,27,0.4500
+2026-12-01,cpa,Padel Automat Čakovice,2,60,27,0.4500
 2026-12-01,dzus,Padel Džus,4,124,74,0.5968
 2026-12-01,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-01,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1050,7 +1050,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-01,vestec,Tenis Centrum HEAD Vestec,5,165,106,0.6424
 2026-12-01,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-02,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-02,cpa,CPA Arena (Czech Padel Academy),2,62,32,0.5161
+2026-12-02,cpa,Padel Automat Čakovice,2,62,32,0.5161
 2026-12-02,dzus,Padel Džus,4,128,88,0.6875
 2026-12-02,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-02,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1064,7 +1064,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-02,vestec,Tenis Centrum HEAD Vestec,5,162,102,0.6296
 2026-12-02,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-03,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-03,cpa,CPA Arena (Czech Padel Academy),2,62,32,0.5161
+2026-12-03,cpa,Padel Automat Čakovice,2,62,32,0.5161
 2026-12-03,dzus,Padel Džus,4,128,78,0.6094
 2026-12-03,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-03,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1078,7 +1078,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-03,vestec,Tenis Centrum HEAD Vestec,5,160,80,0.5000
 2026-12-03,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-04,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-04,cpa,CPA Arena (Czech Padel Academy),2,62,19,0.3065
+2026-12-04,cpa,Padel Automat Čakovice,2,62,19,0.3065
 2026-12-04,dzus,Padel Džus,4,124,95,0.7661
 2026-12-04,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-04,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1091,7 +1091,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-04,thecourt,The Court,2,68,11,0.1618
 2026-12-04,vestec,Tenis Centrum HEAD Vestec,5,160,123,0.7688
 2026-12-04,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-12-05,cpa,CPA Arena (Czech Padel Academy),2,32,7,0.2188
+2026-12-05,cpa,Padel Automat Čakovice,2,32,7,0.2188
 2026-12-05,dzus,Padel Džus,4,68,38,0.5588
 2026-12-05,forpadel,For Padel Zdiměřice,4,60,0,0.0000
 2026-12-05,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1103,7 +1103,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-05,radotin,Padel Radotín,3,45,0,0.0000
 2026-12-05,thecourt,The Court,2,38,5,0.1316
 2026-12-05,vestec,Tenis Centrum HEAD Vestec,5,95,57,0.6000
-2026-12-06,cpa,CPA Arena (Czech Padel Academy),2,62,39,0.6290
+2026-12-06,cpa,Padel Automat Čakovice,2,62,39,0.6290
 2026-12-06,dzus,Padel Džus,4,120,98,0.8167
 2026-12-06,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-06,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1116,7 +1116,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-06,thecourt,The Court,2,68,35,0.5147
 2026-12-06,vestec,Tenis Centrum HEAD Vestec,5,160,119,0.7438
 2026-12-07,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-07,cpa,CPA Arena (Czech Padel Academy),2,62,18,0.2903
+2026-12-07,cpa,Padel Automat Čakovice,2,62,18,0.2903
 2026-12-07,dzus,Padel Džus,4,128,58,0.4531
 2026-12-07,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-07,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1130,7 +1130,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-07,vestec,Tenis Centrum HEAD Vestec,5,170,91,0.5353
 2026-12-07,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-08,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-08,cpa,CPA Arena (Czech Padel Academy),2,62,28,0.4516
+2026-12-08,cpa,Padel Automat Čakovice,2,62,28,0.4516
 2026-12-08,dzus,Padel Džus,4,128,90,0.7031
 2026-12-08,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-08,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1144,7 +1144,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-08,vestec,Tenis Centrum HEAD Vestec,5,170,113,0.6647
 2026-12-08,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-09,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-09,cpa,CPA Arena (Czech Padel Academy),2,62,26,0.4194
+2026-12-09,cpa,Padel Automat Čakovice,2,62,26,0.4194
 2026-12-09,dzus,Padel Džus,4,128,78,0.6094
 2026-12-09,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-09,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1158,7 +1158,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-09,vestec,Tenis Centrum HEAD Vestec,5,160,106,0.6625
 2026-12-09,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-10,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-10,cpa,CPA Arena (Czech Padel Academy),2,54,30,0.5556
+2026-12-10,cpa,Padel Automat Čakovice,2,54,30,0.5556
 2026-12-10,dzus,Padel Džus,4,112,94,0.8393
 2026-12-10,forpadel,For Padel Zdiměřice,4,104,0,0.0000
 2026-12-10,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
@@ -1172,7 +1172,7 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-10,vestec,Tenis Centrum HEAD Vestec,5,150,81,0.5400
 2026-12-10,wilson,Wilson Tenis Centrum,2,60,0,0.0000
 2026-12-11,cisarska,Areál Císařská louka,3,72,0,0.0000
-2026-12-11,cpa,CPA Arena (Czech Padel Academy),2,62,21,0.3387
+2026-12-11,cpa,Padel Automat Čakovice,2,62,21,0.3387
 2026-12-11,dzus,Padel Džus,4,128,89,0.6953
 2026-12-11,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-11,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000

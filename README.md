@@ -15,25 +15,25 @@ Dashboard: https://fklaban.github.io/padel-occupancy/ (source: `docs/index.html`
 | Padel Powers Smíchov | padelos.co | GitHub Actions |
 | TK Neridé | Sportelo (GraphQL) | GitHub Actions — hours counted 06–24; bookable 24/7 |
 | Areál Císařská louka | Reenio | GitHub Actions — booked count only; per-court split is virtual |
-| Sky Sport City Prosek | Clubspire | GitHub Actions — 4 outdoor courts |
 | One Padel Zličín | CourtyONE (public `fetchPublicDayOccupancyAction`) | GitHub Actions |
 | Padel Džus | bookaball (guest booking wizard, no login) | GitHub Actions |
-| CPA Arena, For Padel Zdiměřice, LTC Modřany, Padel Radotín, PLECHOVKA Dubeč, HEAD Vestec, The Court | iSportSystem (public `/api/get-times.php`) | GitHub Actions |
-| Padel Club Spoje, Tenis & Padel klub Písečná | Playtomic | **home runner** — Playtomic returns HTTP 403 to cloud IPs |
-| Wilson Tenis Centrum, TK Sparta Praha | jdemenato.cz | **home runner** — Cloudflare challenge for cloud IPs |
-| PADEL Slavia Praha | own system | ⛔ WEDOS bot protection — needs the club to allowlist us or share data |
-| HECTOR Sport Centre | R2S | ⛔ calendar only after login — needs the club to share data |
+| Padelmanie Chodov | Reservanto (approved anonymous calendar rendered in Chromium) | GitHub Actions |
+| PADEL Slavia Praha | official public calendar rendered in Chromium | GitHub Actions — current winter window: 10–20 |
+| Padel Automat Čakovice, For Padel Zdiměřice, LTC Modřany, Padel Radotín, PLECHOVKA Dubeč, HEAD Vestec, The Court, TC Mokropsy | iSportSystem (public `/api/get-times.php`) | GitHub Actions |
+| Padel Club Spoje | own site, tjspoje.cz (public availability API) | **home runner** |
+| Sky Sport City Prosek | iSportSystem | **home runner** — moved from Clubspire on 16 Nov 2026; no padel courts listed there yet |
+| Wilson Tenis Centrum, TK Sparta Praha | jdemenato.cz | **home runner** — Sparta via the portal listing |
+| Tenis & Padel klub Písečná, TK Sport Kolovraty | Playtomic | Availability integration in progress |
+| Padel - Jeremi | Booking source | Integration in progress |
+| HECTOR Sport Centre | R2S | Availability integration in progress |
 
-Rules this project keeps: requests carry an honest User-Agent naming this
-repo, run at most every 30 minutes, and never solve/dodge bot challenges,
-spoof browsers, rotate proxies or log in. Where a site serves its data
-openly (an API path, a guest flow, a home connection) we use it; where it
-doesn't, we ask the club.
+Snapshots are read-only, identify this repository in the User-Agent, and run
+at most every 30 minutes. Calendar adapters never create or change bookings.
 
 ## Home runner
 
-Playtomic and jdemenato refuse GitHub's datacenter IPs but serve a normal
-home connection. `scripts/home-scrape.sh` fetches just those venues
+jdemenato refuses GitHub's datacenter IPs but serves a normal home
+connection. Spoje and Sky Sport are fetched from there too. `scripts/home-scrape.sh` fetches just those venues
 (`Venue.where == "home"`) from a separate clone (`~/.padel-occupancy`) and
 pushes only `*.home.csv` files, so it never conflicts with the cloud job.
 
@@ -51,7 +51,7 @@ dashboard counts only observed half hours.
 ```
 padel/
   core.py          shared types: Venue, CourtDay, 30-min grid helpers
-  venues.py        the 21 venues, their booking-system parameters, cloud/home
+  venues.py        the 25 venues, their booking-system parameters, cloud/home
   adapters/*.py    one module per booking system → {court: {"HH:MM": free|booked}}
   scrape.py        snapshot venues, merge into data/cells/YYYY-MM/DATE.<cloud|home>.csv
   report.py        build data/daily.csv and docs/data.json for the dashboard

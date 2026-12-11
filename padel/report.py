@@ -47,13 +47,10 @@ def last_runs() -> dict[str, dict]:
 
 
 def main() -> None:
-    enabled = {v.id for v in VENUES if not v.disabled}
     daily = defaultdict(lambda: [0, 0, set()])  # (date, venue) -> [booked, total, courts]
     heat = defaultdict(lambda: [0, 0])  # (venue, weekday, hour) -> [booked, total]
 
     for (day, venue, court_id, slot), r in load_cells().items():
-        if venue not in enabled:
-            continue
         booked = r["status"] == "booked"
         d = daily[(day, venue)]
         d[0] += booked
