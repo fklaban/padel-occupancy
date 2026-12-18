@@ -1294,9 +1294,12 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-18,modrany,LTC Modřany 2005,3,93,0,0.0000
 2026-12-18,mokropsy,TC Mokropsy,1,31,0,0.0000
 2026-12-18,neride,TK Neridé,3,108,73,0.6759
-2026-12-18,onepadel,One Padel Zličín,9,306,159,0.5196
-2026-12-18,plechovka,PLECHOVKA Dubeč,3,81,34,0.4198
-2026-12-18,powers,Padel Powers Smíchov,8,288,208,0.7222
+2026-12-18,onepadel,One Padel Zličín,9,306,166,0.5425
+2026-12-18,plechovka,PLECHOVKA Dubeč,3,81,39,0.4815
+2026-12-18,powers,Padel Powers Smíchov,8,288,214,0.7431
 2026-12-18,radotin,Padel Radotín,3,90,0,0.0000
+2026-12-18,sparta,TK Sparta Praha,2,52,0,0.0000
+2026-12-18,spoje,Padel Club Spoje,2,52,0,0.0000
 2026-12-18,thecourt,The Court,2,68,13,0.1912
 2026-12-18,vestec,Tenis Centrum HEAD Vestec,5,170,88,0.5176
+2026-12-18,wilson,Wilson Tenis Centrum,2,60,0,0.0000
