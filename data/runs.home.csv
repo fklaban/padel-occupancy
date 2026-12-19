@@ -8311,3 +8311,7 @@ observed_at,date,venue,result,courts,cells,error
 2026-12-19T12:05:06+01:00,2026-12-19,skysport,empty,0,0,no padel courts in response
 2026-12-19T12:05:06+01:00,2026-12-19,wilson,error,0,0,RuntimeError: jdemenato timetable not found: HTTP 403 https://jdemenato.cz/reservation/wilson-tenis-centrum/reservationcalendaroverview – 'Just a moment...'
 2026-12-19T12:05:06+01:00,2026-12-19,sparta,error,0,0,RuntimeError: jdemenato timetable not found: HTTP 403 https://jdemenato.cz/reservation/portalsearchcalendar/517784087/TK-Sparta-Praha – 'Just a moment...'
+2026-12-19T12:35:06+01:00,2026-12-19,spoje,ok,2,32,
+2026-12-19T12:35:06+01:00,2026-12-19,skysport,empty,0,0,no padel courts in response
+2026-12-19T12:35:06+01:00,2026-12-19,wilson,error,0,0,RuntimeError: jdemenato timetable not found: HTTP 403 https://jdemenato.cz/reservation/wilson-tenis-centrum/reservationcalendaroverview – 'Just a moment...'
+2026-12-19T12:35:06+01:00,2026-12-19,sparta,error,0,0,RuntimeError: jdemenato timetable not found: HTTP 403 https://jdemenato.cz/reservation/portalsearchcalendar/517784087/TK-Sparta-Praha – 'Just a moment...'
