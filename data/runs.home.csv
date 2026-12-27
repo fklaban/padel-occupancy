@@ -9447,3 +9447,7 @@ observed_at,date,venue,result,courts,cells,error
 2026-12-27T15:07:23+01:00,2026-12-27,skysport,empty,0,0,no padel courts in response
 2026-12-27T15:07:23+01:00,2026-12-27,wilson,ok,2,60,
 2026-12-27T15:07:23+01:00,2026-12-27,sparta,ok,2,48,
+2026-12-27T15:35:06+01:00,2026-12-27,spoje,ok,2,20,
+2026-12-27T15:35:06+01:00,2026-12-27,skysport,empty,0,0,no padel courts in response
+2026-12-27T15:35:06+01:00,2026-12-27,wilson,ok,2,60,
+2026-12-27T15:35:06+01:00,2026-12-27,sparta,ok,2,48,
