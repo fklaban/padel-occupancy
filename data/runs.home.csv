@@ -9443,3 +9443,7 @@ observed_at,date,venue,result,courts,cells,error
 2026-12-27T14:35:01+01:00,2026-12-27,skysport,error,0,0,"ConnectionError: HTTPSConnectionPool(host='skysportcity.isportsystem.cz', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='skysportcity.isportsystem.cz', port=443): Failed to resolve 'skysportcity.isportsystem.cz' ([Errno 8] nodename nor servname prov"
 2026-12-27T14:35:01+01:00,2026-12-27,wilson,ok,2,60,
 2026-12-27T14:35:01+01:00,2026-12-27,sparta,ok,2,48,
+2026-12-27T15:07:23+01:00,2026-12-27,spoje,ok,2,22,
+2026-12-27T15:07:23+01:00,2026-12-27,skysport,empty,0,0,no padel courts in response
+2026-12-27T15:07:23+01:00,2026-12-27,wilson,ok,2,60,
+2026-12-27T15:07:23+01:00,2026-12-27,sparta,ok,2,48,
