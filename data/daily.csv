@@ -1438,16 +1438,19 @@ date,venue,name,courts,observed_slots,booked_slots,occupancy
 2026-12-27,thecourt,The Court,2,68,22,0.3235
 2026-12-27,vestec,Tenis Centrum HEAD Vestec,5,160,107,0.6687
 2026-12-27,wilson,Wilson Tenis Centrum,2,60,0,0.0000
-2026-12-28,cpa,Padel Automat Čakovice,2,62,29,0.4677
+2026-12-28,cpa,Padel Automat Čakovice,2,62,31,0.5000
 2026-12-28,dzus,Padel Džus,4,128,85,0.6641
 2026-12-28,forpadel,For Padel Zdiměřice,4,112,0,0.0000
 2026-12-28,hagibor,Hagibor Padel Bohemians,1,30,0,0.0000
 2026-12-28,modrany,LTC Modřany 2005,3,93,0,0.0000
 2026-12-28,mokropsy,TC Mokropsy,1,31,0,0.0000
-2026-12-28,neride,TK Neridé,3,108,71,0.6574
-2026-12-28,onepadel,One Padel Zličín,9,306,168,0.5490
-2026-12-28,plechovka,PLECHOVKA Dubeč,3,81,38,0.4691
-2026-12-28,powers,Padel Powers Smíchov,8,288,244,0.8472
+2026-12-28,neride,TK Neridé,3,108,73,0.6759
+2026-12-28,onepadel,One Padel Zličín,9,306,188,0.6144
+2026-12-28,plechovka,PLECHOVKA Dubeč,3,81,35,0.4321
+2026-12-28,powers,Padel Powers Smíchov,8,288,249,0.8646
 2026-12-28,radotin,Padel Radotín,3,90,0,0.0000
-2026-12-28,thecourt,The Court,2,68,28,0.4118
-2026-12-28,vestec,Tenis Centrum HEAD Vestec,5,170,99,0.5824
+2026-12-28,sparta,TK Sparta Praha,2,52,0,0.0000
+2026-12-28,spoje,Padel Club Spoje,2,52,0,0.0000
+2026-12-28,thecourt,The Court,2,68,30,0.4412
+2026-12-28,vestec,Tenis Centrum HEAD Vestec,5,170,108,0.6353
+2026-12-28,wilson,Wilson Tenis Centrum,2,60,0,0.0000
