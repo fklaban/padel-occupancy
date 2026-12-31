@@ -9935,3 +9935,7 @@ observed_at,date,venue,result,courts,cells,error
 2026-12-31T15:43:09+01:00,2026-12-31,skysport,empty,0,0,no padel courts in response
 2026-12-31T15:43:09+01:00,2026-12-31,wilson,ok,2,60,
 2026-12-31T15:43:09+01:00,2026-12-31,sparta,error,0,0,"ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+2026-12-31T16:22:31+01:00,2026-12-31,spoje,ok,2,18,
+2026-12-31T16:22:31+01:00,2026-12-31,skysport,empty,0,0,no padel courts in response
+2026-12-31T16:22:31+01:00,2026-12-31,wilson,ok,2,60,
+2026-12-31T16:22:31+01:00,2026-12-31,sparta,ok,2,52,
